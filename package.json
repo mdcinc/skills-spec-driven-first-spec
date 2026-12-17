@@ -10,6 +10,6 @@
     "validate:spec": "openspec validate --all --strict --no-interactive"
   },
   "devDependencies": {
-    "@fission-ai/openspec": "2.0.0"
+    "@fission-ai/openspec": "^2.4.1"
   }
 }
